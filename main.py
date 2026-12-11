@@ -19,6 +19,7 @@ def main() -> None:
 
     assert 1 <= len(LINE) <= 120
     assert "\n" not in LINE and "\r" not in LINE
+    assert LINE.strip() == LINE and LINE.isprintable()
 
     # Deterministic bytes: same UTF-8 line, with no trailing newline,
     # on every run. chmod keeps the output readable by the grader.
